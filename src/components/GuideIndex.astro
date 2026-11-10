@@ -1,0 +1,50 @@
+---
+import { allLinksByCategory, allPages, categoryLinks } from '../data/seo-pages';
+import { CATEGORY_META, type CategoryKey } from '../data/guide-config';
+
+interface Props {
+  compact?: boolean;
+  current?: string;
+  category?: CategoryKey;
+}
+const { compact = false, current, category } = Astro.props;
+const useCompact = compact && category !== undefined;
+const groups = useCompact && category
+  ? [{ key: category, links: categoryLinks(category, current) }]
+  : allLinksByCategory();
+const otherHubs = (['winter', 'dining', 'transit', 'nearby', 'extras'] as CategoryKey[])
+  .filter((key) => key !== category);
+const heading = useCompact && category
+  ? `More in ${CATEGORY_META[category].label}`
+  : 'Explore the full visitor guide';
+---
+<section id="guides" class="py-16">
+  <div class="mx-auto max-w-7xl px-5">
+    <p class="section-kicker">Visitor guides</p>
+    <h2 class="display mt-3 text-4xl font-bold">{heading}</h2>
+    {!useCompact && <p class="mt-4 max-w-3xl leading-8">{allPages.length} separate English guides, grouped by topic. Each one answers a different planning question about Campus Martius Park and downtown Detroit.</p>}
+    <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {groups.map((group) => (
+        <div class="card rounded-3xl p-6">
+          <h3 class="text-xl font-bold">{CATEGORY_META[group.key].label}</h3>
+          <p class="mt-2 text-sm leading-7">{CATEGORY_META[group.key].blurb}</p>
+          <p class="mt-3 text-sm"><a class="underline font-bold" href={CATEGORY_META[group.key].hub}>{CATEGORY_META[group.key].hubLabel} hub</a></p>
+          {group.links.length > 0 && (
+            <ul class="mt-4 space-y-2 text-sm">
+              {group.links.map((link) => <li><a class="underline" href={link.href}>{link.label}</a></li>)}
+            </ul>
+          )}
+        </div>
+      ))}
+    </div>
+    {useCompact && (
+      <div class="mt-8 text-sm leading-8">
+        <p><b>Other topics:</b></p>
+        <ul class="mt-2 flex flex-wrap gap-x-5">
+          {otherHubs.map((key) => <li><a class="underline" href={CATEGORY_META[key].hub}>{CATEGORY_META[key].label}</a></li>)}
+        </ul>
+        <p class="mt-4"><a class="underline font-bold" href="/#guides">Browse all {allPages.length} guides from the home page</a></p>
+      </div>
+    )}
+  </div>
+</section>

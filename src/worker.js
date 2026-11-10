@@ -9,7 +9,7 @@ export async function handleRequest(request, env, context, render = astro.fetch)
     url.hostname = 'martiuspark.com'; url.protocol = 'https:'; url.port = '';
     return new Response(null, {status:308, headers:{location:url.toString(),'cache-control':'no-store',...securityHeaders}});
   }
-  if (['/directory','/the-rink','/dining','/parking','/privacy'].includes(url.pathname)) {
+  if (url.pathname !== '/' && !url.pathname.endsWith('/') && !url.pathname.includes('.') && !url.pathname.startsWith('/404')) {
     url.pathname += '/';
     return new Response(null, {status:308,headers:{location:url.toString(),'cache-control':'no-store',...securityHeaders}});
   }

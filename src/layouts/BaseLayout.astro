@@ -6,6 +6,7 @@ interface Props {
   description: string;
   path?: string;            // Path within the site, e.g. '/directory/'
   ogImage?: string;
+  ogImageAlt?: string;
   jsonLd?: Record<string, unknown>[];
   current?: string;         // Nav key to highlight as active
   noindex?: boolean;
@@ -16,6 +17,7 @@ const {
   description,
   path = '/',
   ogImage,
+  ogImageAlt,
   jsonLd = [],
   current,
   noindex = false,
@@ -25,6 +27,7 @@ const site = Astro.site;
 const canonical = site ? new URL(path, site).href : `https://martiuspark.com${path}`;
 const defaultOg = 'https://martiuspark.com/images/park-cover.png';
 const ogUrl = ogImage || defaultOg;
+const ogAlt = ogImageAlt || 'Illustration of a city square and skyline; not a photograph or site plan';
 const mapsUrl = 'https://maps.app.goo.gl/P7XAiSujmMeMguXK7';
 const phone = '+1-313-566-8250';
 
@@ -55,7 +58,7 @@ const navItems = [
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={ogUrl} />
-  <meta property="og:image:alt" content="Illustration of a city square and skyline; not a photograph or site plan" />
+  <meta property="og:image:alt" content={ogAlt} />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
@@ -112,7 +115,7 @@ const navItems = [
           <a href="/#map" class="hover:text-[#f0bc56]">Map</a>
         </nav>
       </div>
-      <p class="mt-6 text-sm"><a href="/privacy/" class="underline">Privacy &amp; cookies</a> · <a href="/#sources" class="underline">Sources &amp; illustration credits</a></p>
+      <p class="mt-6 text-sm"><a href="/#guides" class="underline">All visitor guides</a> · <a href="/privacy/" class="underline">Privacy &amp; cookies</a> · <a href="/#sources" class="underline">Sources &amp; illustration credits</a></p>
       <p class="mt-8 border-t border-white/10 pt-6 text-xs text-white/85">Independent, unofficial visitor guide — not affiliated with the City of Detroit, Downtown Detroit Partnership, or Google. Rating is a dated, manually checked Google Maps snapshot, not our own survey.</p>
     </div>
   </footer>

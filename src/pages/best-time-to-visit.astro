@@ -1,0 +1,7 @@
+---
+import GuidePage from '../components/GuidePage.astro';
+import { requirePage } from '../data/seo-pages';
+export const prerender = true;
+const page = requirePage('best-time-to-visit');
+---
+<GuidePage page={page} />

@@ -4,6 +4,8 @@ export interface GuideSection {
   heading: string;
   body: string;
   bullets?: string[];
+  links?: GuideLink[];
+  stops?: { name: string; detail: string; links: GuideLink[] }[];
 }
 
 export interface GuideLink {

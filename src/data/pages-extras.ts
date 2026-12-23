@@ -64,43 +64,149 @@ export const extrasPages: GuidePageData[] = [
     slug: 'half-day-downtown-detroit',
     category: 'extras',
     title: 'Half Day in Downtown Detroit | Campus Martius Route',
-    description: 'A structured half-day downtown Detroit route from Campus Martius Park, combining public spaces, landmarks and the riverfront with access checks.',
+    description: 'Plan a free, self-guided half day from Campus Martius Park to Detroit’s Art Deco landmarks and riverfront, with transit, winter swaps and 12 FAQs.',
     h1: 'Half a day in downtown Detroit',
     kicker: 'Detroit · extended itinerary',
-    intro: 'A half-day works as a chain of separately confirmed stops. This route starts at the park and keeps each destination’s own access rules visible.',
+    intro: 'Start at Campus Martius Park, see the Guardian Building and Spirit of Detroit, then finish at Hart Plaza and the RiverWalk if the weather holds. Budget three to four hours for this free, self-guided route, including a break and time to get back.',
     sections: [
       {
-        heading: 'Plan the chain, not the clock',
-        body: 'Pick a start time, confirm one dated anchor activity, and list the stops you want in order. This guide does not publish walking times, distances or a fixed duration. Weather, daylight, events and venue hours determine how many stops are realistic.'
+        heading: 'Why spend half a day here?',
+        body: 'The walk shows three sides of Detroit in one outing: its public squares, the Art Deco buildings of the Financial District and the river that separates Detroit from Windsor. It suits a first visit when you want to see downtown on foot without committing to a museum or a guided tour. Plan the stops around one thing you want to see most, then use the rest as options.'
       },
       {
-        heading: 'Part 1 — the park and its neighbours',
-        body: 'Begin at 800 Woodward Ave. Add the seasonal activity that is confirmed for your date, then continue to Cadillac Square or Woodward Esplanade. These are separate public spaces with their own programmes; check for event setups that change pedestrian routes.'
+        heading: 'What to see on the walk',
+        body: 'Start at 800 Woodward Avenue. The numbered stops work south toward the water, with short detours for architecture and public art.',
+        stops: [
+          {
+            name: 'Campus Martius Park and Cadillac Square',
+            detail: 'Meet by the park fountain, then look across toward Cadillac Square, a separate public space next to the park. Start with a short look around both. If an event or the rink is your main reason for coming, check its entrance and terms first and let that visit set the pace.',
+            links: [
+              { href: '/campus-martius-map/', label: 'Campus Martius Park map' },
+              { href: '/nearby/cadillac-square/', label: 'Cadillac Square guide' }
+            ]
+          },
+          {
+            name: 'The Guardian Building',
+            detail: 'From the park, head south on Woodward and turn west at Congress Street for Griswold Street. The Guardian Building is at 500 Griswold. Look up at the brickwork from the sidewalk. The tower is a working office building, so make the decorated lobby an optional stop and confirm public entry and photography rules with management.',
+            links: [{ href: '/nearby/guardian-building/', label: 'Guardian Building guide' }]
+          },
+          {
+            name: 'The Spirit of Detroit',
+            detail: 'Return toward Woodward and continue south through the Woodward Esplanade to Larned Street. Continue toward Jefferson Avenue for Spirit Plaza and Marshall Fredericks’s bronze outside the Coleman A. Young Municipal Center. Event setups can change the approach. Use the marked crossings and follow the signed pedestrian route.',
+            links: [
+              { href: '/nearby/woodward-esplanade/', label: 'Woodward Esplanade guide' },
+              { href: '/nearby/spirit-of-detroit/', label: 'Spirit of Detroit guide' }
+            ]
+          },
+          {
+            name: 'Hart Plaza and a short RiverWalk stretch',
+            detail: 'From Spirit Plaza, cross Jefferson at a marked crossing toward Hart Plaza. Look for the Gateway to Freedom memorial near the river. If the waterfront connection is open, follow the RiverWalk east toward the Renaissance Center and decide at the plaza how far you want to go. Hart Plaza and the RiverWalk have separate access and event arrangements.',
+            links: [
+              { href: '/nearby/hart-plaza/', label: 'Hart Plaza guide' },
+              { href: '/nearby/detroit-riverwalk/', label: 'Detroit RiverWalk guide' }
+            ]
+          }
+        ]
       },
       {
-        heading: 'Part 2 — architecture and civic landmarks',
-        body: 'Continue towards downtown landmarks such as the Guardian Building, the Spirit of Detroit or Capitol Park. Building interiors are not guaranteed to be open, and photography rules belong to each building. Confirm entry and hours before making an interior stop part of the plan.'
+        heading: 'Make time for a downtown lunch or coffee',
+        body: 'Check the Cadillac Square calendar if you want seasonal food trucks or a market. Keep a nearby café or lunch spot as a backup because vendors and event setups change. For an easy finish, return toward Campus Martius before eating. If you have a reservation elsewhere, eat there first or treat it as the route’s finish so you don’t have to double back.',
+        links: [
+          { href: '/cadillac-square-food-trucks/', label: 'Cadillac Square food trucks' },
+          { href: '/restaurants-near-campus-martius/', label: 'Restaurants near Campus Martius' }
+        ]
       },
       {
-        heading: 'Part 3 — the waterfront',
-        body: 'Hart Plaza and the Detroit International RiverWalk are separate riverfront destinations. Check current access, any dated event programme and the weather before continuing, and plan the return journey deliberately. Finish with a meal at a venue whose hours you have confirmed.'
+        heading: 'A suggested half-day itinerary',
+        body: 'On a fair-weather day, begin at the fountain, take the Guardian detour, then finish the outdoor portion at Hart Plaza. Choose your return before extending east on the RiverWalk. These are suggested time blocks for looking around, walking and pausing, not measured times between entrances.',
+        bullets: [
+          'Allow 30–45 minutes to orient yourself at the park and Cadillac Square. Swap in Capitol Park for an architecture detour if Cadillac Square is fenced for an event.',
+          'Budget 45–60 minutes for the Guardian Building exterior and Spirit Plaza, including the walk between them. If confirmed lobby access or a photo stop takes longer, cut the waterfront stretch first.',
+          'Set aside 45–60 minutes for Hart Plaza and a short waterfront visit, then allow 60–75 minutes for lunch, the return trip and a buffer for crossings and transit.'
+        ],
+        links: [{ href: '/nearby/capitol-park/', label: 'Capitol Park detour' }]
+      },
+      {
+        heading: 'When to go and what to do in bad weather',
+        body: 'Start in daylight if you want to see the upper façades and use unfamiliar crossings. On a hot day, do the exposed plazas early and take a longer lunch break. In winter, check the National Weather Service forecast and wind chill before committing to the river. If freezing rain, strong wind or a waterfront closure makes that leg impractical, shorten the walk to the park and the Guardian exterior if conditions allow.',
+        bullets: [
+          'For a substantial indoor alternative, ride the QLINE north to Ferry Street for the Detroit Institute of Arts in Midtown. Confirm museum opening, admission and any holiday closure before you go. Replace the waterfront block with the museum and allow time for the round trip.',
+          'If the forecast makes getting around hazardous, postpone the outdoor route. When the rink is your anchor, check the operator’s same-day notices, admission and rental terms separately.'
+        ],
+        links: [
+          { href: 'https://www.weather.gov/dtx/', label: 'National Weather Service Detroit/Pontiac forecast' },
+          { href: 'https://dia.org/visit', label: 'Detroit Institute of Arts visitor information' },
+          { href: '/the-rink/', label: 'Campus Martius skating guide' }
+        ]
+      },
+      {
+        heading: 'Getting here and getting back',
+        body: 'From Midtown or New Center, use the QLINE streetcar and get off at Campus Martius for the park. The People Mover’s Cadillac Center station is another downtown arrival point. Check the operators’ current route and station notices before leaving. Both operators listed free rides when checked; city or suburban buses, parking and rideshares have separate costs.',
+        bullets: [
+          'From Hart Plaza, walk back toward Larned Street for the People Mover’s Financial District station or toward the QLINE Congress Street stop. The People Mover is a loop, so check the displayed direction and any station closure before boarding.',
+          'If you finish farther east at the Renaissance Center, check that station’s access and street-level entrance before depending on it. For a northbound QLINE ride, the operator lists a connection between Congress Street and Financial District. Allow time to walk between the two.',
+          'If you drive, pick a parking entrance and plan your return before the walk. On event dates, check rates and which streets or garage exits are affected.'
+        ],
+        links: [
+          { href: 'https://www.qlinedetroit.com/on-the-line/', label: 'QLINE station map and stops' },
+          { href: 'https://www.thepeoplemover.com/schedule', label: 'People Mover current service and station notices' },
+          { href: '/parking/', label: 'Downtown parking and transit guide' }
+        ]
+      },
+      {
+        heading: 'Budget, access and practical safety',
+        body: 'The ordinary public-space route has no admission charge. Set aside money separately for meals, parking or a ride back. If you add skating, include admission and rental if needed. Check museum or tour pricing with the operator and allow for taxes and tips when budgeting for a sit-down meal. The Viator guided walk is optional.',
+        bullets: [
+          'Use marked crossings on Woodward and Jefferson, look for streetcars before crossing tracks and obey any event detours. On snowy days, shorten the route if sidewalks or curb ramps are icy.',
+          'Check the building entrance, curb ramps and transit elevators before committing to a step-free route. A station elevator cannot tell you whether every sidewalk or waterfront connection is usable on your date.',
+          'Pick a warm break and a reliable public restroom before setting out, especially if you travel with children. Confirm access with your chosen café, restaurant or indoor venue rather than relying on seasonal park facilities.'
+        ],
+        links: [
+          { href: '/campus-martius-accessibility/', label: 'Campus Martius accessibility planning' },
+          { href: 'https://www.thepeoplemover.com/ada-accomodations', label: 'People Mover accessibility information' }
+        ]
+      },
+      {
+        heading: 'How much time should you leave?',
+        body: 'For a first visit, three to four hours leaves room for the main outdoor stops, a meal and the trip back. If you have only 90 minutes to two hours, keep Campus Martius, the Guardian exterior and Spirit Plaza, then return from there. If you book skating or an indoor visit, trade it for another block and build in arrival time, rather than counting it as an extra quick stop.'
+      },
+      {
+        heading: 'Is this the right route for you?',
+        body: 'Choose the full walk if you enjoy public art, street-level architecture and river views and can adapt the last leg. With young children or less walking tolerance, stay around Campus Martius and Cadillac Square, plan one indoor break and use the shorter park itinerary. If your priority is seeing a specific interior, confirm it first and build your outing around that visit.',
+        links: [{ href: '/one-hour-itinerary/', label: 'Shorter Campus Martius itinerary' }]
       }
     ],
     facts: [
       ['Starting point', '800 Woodward Ave, Detroit, MI 48226'],
-      ['Structure', 'Three parts in a numbered order'],
-      ['Walking times', 'Not published by this guide'],
-      ['Building entry', 'Confirm with each destination'],
-      ['Riverfront access', 'Check current conditions'],
-      ['Information checked', CHECKED]
+      ['Suggested time', 'Three to four hours including a break and the return'],
+      ['Typical finish', 'Hart Plaza or a confirmed return stop near the river'],
+      ['Admission', 'Free self-guided walk; optional activities are separate'],
+      ['Building entry', 'Confirm access and photography rules with each venue'],
+      ['Information checked', '23 December 2026']
+    ],
+    sources: [
+      { href: 'https://downtowndetroit.org/experience-downtown/downtown-detroit-parks/campus-martius/', label: 'Downtown Detroit Partnership — Campus Martius Park' },
+      { href: 'https://downtowndetroit.org/experience-downtown/downtown-detroit-parks/cadillac-square/', label: 'Downtown Detroit Partnership — Cadillac Square' },
+      { href: 'https://downtowndetroit.org/experience-downtown/downtown-detroit-parks/woodward-esplanade/', label: 'Downtown Detroit Partnership — Woodward Esplanade' },
+      { href: 'https://www.guardianbuilding.com/', label: 'Guardian Building — address and building information' },
+      { href: 'https://marshallfredericks.org/spirit-of-detroit/', label: 'Marshall M. Fredericks Sculpture Museum — Spirit of Detroit' },
+      { href: 'https://visitdetroit.com/inside-the-d/iconic-landmarks/', label: 'Visit Detroit — Hart Plaza and its monuments' },
+      { href: 'https://www.detroitriverfront.org/plan-your-visit/visitor-info', label: 'Detroit Riverfront Conservancy — access and visitor information' },
+      { href: 'https://www.thepeoplemover.com/stations-guide', label: 'People Mover — station locations and transfers' }
     ],
     faqs: [
-      ['How long does the route take?', 'This guide does not publish a duration. Venue hours, queues and weather determine the pace.'],
-      ['Do I need tickets?', 'Only for activities that charge admission, such as skating. Check each stop’s own terms.'],
-      ['Can I include the rink?', 'Yes, within the published 2026/27 season and its hours. It is a separate activity with its own admission.'],
-      ['Are all the landmarks open to visitors?', 'No. Building interiors and hours are set by each destination. Confirm before travelling.'],
-      ['Is the route suitable in winter?', 'It can be, but snow, ice and event setups change routes. Check conditions on the day.'],
-      ['Where should I eat?', 'Choose a venue and confirm its hours and reservation terms. See the nearby restaurants guide.']
+      ['Where should our group meet?', 'Use the Campus Martius fountain at 800 Woodward Avenue as your meeting point. On an event day, agree on a nearby open sidewalk corner in advance in case barriers change the approach.'],
+      ['Do I need tickets for the route?', 'There is no ticket for the self-guided walk. Buy separately only if you choose a paid activity such as skating, a museum or a guided tour.'],
+      ['Can I include the rink?', 'Yes, if the rink is operating during your visit. Check its seasonal schedule and the session’s terms, then make it your main stop and leave the longer river walk for another outing.'],
+      ['Can I count on entering the Guardian Building?', 'Plan the exterior first. Confirm lobby access before you go and ask about photos inside. Access to a lobby does not establish that upper floors are open to visitors.'],
+      ['Is the route suitable in winter?', 'Use the short downtown route when sidewalks are clear and stop for a warm break. If the waterfront is exposed to strong wind or the paths are icy, leave it out. Check weather and venue notices before departure.'],
+      ['Where should I eat if the food trucks aren’t there?', 'Start with a café or restaurant near the park as your fallback. Check hours and whether you need a reservation, especially when a game or another large event is nearby.'],
+      ['What if I only have one hour?', 'Stay around Campus Martius and Cadillac Square or pick one nearby architecture stop. Keep your remaining time for the walk back instead of trying to reach the river.'],
+      ['Where is the best transit transfer from Hart Plaza?', 'For a transfer between the People Mover and QLINE, use Financial District and Congress Street. They are different stops, so leave time for the street-level walk and check service at both.'],
+      ['Can I do the route with a stroller or wheelchair?', 'Start with the shorter downtown loop. Look up the station elevators, ask the venue about accessible entrances and pick a backup if snow, construction or an event blocks a curb ramp.'],
+      ['What is a good indoor fallback if the museum is closed?', 'Confirm a café or restaurant with seating and make it the main stop. Rely on the Guardian lobby only if management confirms access. If travel itself is hazardous, postpone.'],
+      ['Which end is better for photos?', 'Choose the Financial District for detailed building exteriors and Hart Plaza for views across the river. Keep to the sidewalk or designated promenade, and don’t enter a traffic lane or blocked event area to frame a shot.'],
+      ['Are Hart Plaza and the RiverWalk the same stop?', 'Hart Plaza is a civic plaza with monuments. The RiverWalk is the waterfront path. You can stop at the plaza and head back if access to the path is restricted or you are short on time.']
     ],
     related: [
       { href: '/one-hour-itinerary/', label: 'One-hour itinerary' },
@@ -108,9 +214,10 @@ export const extrasPages: GuidePageData[] = [
       { href: '/nearby/detroit-riverwalk/', label: 'RiverWalk guide' },
       { href: '/restaurants-near-campus-martius/', label: 'Nearby restaurants' }
     ],
+    heroImage: '/images/campus-martius-lawn.jpg',
     schema: 'Article',
     mapsQuery: 'Campus Martius Park Detroit',
-    checked: CHECKED
+    checked: '23 December 2026'
   },
   {
     slug: 'campus-martius-history',
